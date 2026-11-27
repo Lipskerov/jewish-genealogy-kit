@@ -5,6 +5,8 @@ description: Registry of archives, databases and digitized sources for Jewish ge
 
 # Where to find the document
 
+**Full access matrix — every resource with account needs and whether Claude can reach it directly, via Claude in Chrome, or only through the owner: `ACCESS.md` in the project root. Read it before any search.**
+
 **URLs change. Verify on opening.** Reachability was tested by script on 2026-11-27:
 `OK` = page opened · `browser` = site blocks scripts (403) — open it in the owner's browser, often with a free login ·
 `geo` = no answer from outside the country (Russian state sites often block foreign IPs) — try later, VPN, or a helper.

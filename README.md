@@ -14,6 +14,7 @@ only the method, the structure, the source registry and the tools are kept.
 |---|---|
 | `START_HERE.md` | **The first message to paste into Claude.** Do this first. |
 | `CLAUDE.md` | Rules Claude follows in this folder (evidence standard, statuses, privacy). Fill in the 4 blanks at the top. |
+| `ACCESS.md` | **Every resource (105 entries): what it gives, whether a login/payment is needed, and whether Claude reaches it directly, through Claude in Chrome with your login, or only you can.** |
 | `METHODOLOGY.md` | How the original project was done: stages, what worked, what failed, lessons. |
 | `.claude/skills/` | 7 skills Claude loads automatically: research method, archive/resource registry, person cards, archive letters, tree build, critic review, reading old records. |
 | `00_TASKS/` | Plan, hypotheses, session journal, questionnaire for relatives. |

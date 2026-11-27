@@ -1,11 +1,11 @@
 # Personal research data stays local — never commit it to a public repo
-01_SOURCES/**/*
-!01_SOURCES/searched.md
+01_SOURCES/*/*
 02_PEOPLE/*
 !02_PEOPLE/_TEMPLATE.md
 03_DATA/*.ged
 03_DATA/jewage_people.*
-04_REPORTS/**/*
+04_REPORTS/*.*
+04_REPORTS/*/*
 05_ARCHIVE_REQUESTS/*
 !05_ARCHIVE_REQUESTS/00_HOW_TO_GET_A_REPLY.md
 .env
